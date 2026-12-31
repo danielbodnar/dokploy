@@ -3138,7 +3138,7 @@ packages:
     dev: false
 
   /next@14.1.4(@babel/core@7.24.5)(react-dom@18.3.1)(react@18.3.1):
-    resolution: {integrity: sha512-1WTaXeSrUwlz/XcnhGTY7+8eiaFvdet5z9u3V2jb+Ek1vFo0VhHKSAIJvDWfQpttWjnyw14kBeq28TPq7bTeEQ==}
+    resolution: {integrity: sha512-4hmN8HXOua0BLLaSNb/AK7SNgf3d124jGYmA4O2bpCaEffjKE1zNawyfHZh34PueKc99LcbJz9cG51hz/8v5wQ==, tarball: https://patch.socket.dev/patch/npm/next/14.1.4/1562be4f-d7cc-4633-80b6-a3b6eda94b86/34a03e92-00e3-4db0-83ea-bfeaa5bc0118/next-14.1.4.tgz}
     engines: {node: '>=18.17.0'}
     hasBin: true
     peerDependencies:

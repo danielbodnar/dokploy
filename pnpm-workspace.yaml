@@ -3,5 +3,6 @@ packages:
   - "apps/dokploy"
   - "apps/schedules"
   - "packages/server"
+trustLockfile: true
 
 
